@@ -1,0 +1,296 @@
+===== OS =====
+===== Kernel =====
+Linux autodl-container-afzl2bg1l8-ae7b7e67 5.15.0-78-generic #85-Ubuntu SMP Fri Jul 7 15:25:09 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux
+===== CPU =====
+Architecture:                    x86_64
+CPU op-mode(s):                  32-bit, 64-bit
+Address sizes:                   52 bits physical, 57 bits virtual
+Byte Order:                      Little Endian
+CPU(s):                          208
+On-line CPU(s) list:             0-207
+Vendor ID:                       GenuineIntel
+Model name:                      Intel(R) Xeon(R) Platinum 8470Q
+CPU family:                      6
+Model:                           143
+Thread(s) per core:              2
+Core(s) per socket:              52
+Socket(s):                       2
+Stepping:                        8
+Frequency boost:                 enabled
+CPU max MHz:                     2101.0000
+CPU min MHz:                     800.0000
+BogoMIPS:                        4200.00
+Flags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 invpcid_single intel_ppin cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local split_lock_detect avx_vnni avx512_bf16 wbnoinvd dtherm ida arat pln pts avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq la57 rdpid bus_lock_detect cldemote movdiri movdir64b enqcmd fsrm md_clear serialize tsxldtrk pconfig arch_lbr amx_bf16 avx512_fp16 amx_tile amx_int8 flush_l1d arch_capabilities
+Virtualization:                  VT-x
+L1d cache:                       4.9 MiB (104 instances)
+L1i cache:                       3.3 MiB (104 instances)
+L2 cache:                        208 MiB (104 instances)
+L3 cache:                        210 MiB (2 instances)
+NUMA node(s):                    2
+NUMA node0 CPU(s):               0-51,104-155
+NUMA node1 CPU(s):               52-103,156-207
+Vulnerability Itlb multihit:     Not affected
+Vulnerability L1tf:              Not affected
+Vulnerability Mds:               Not affected
+Vulnerability Meltdown:          Not affected
+Vulnerability Mmio stale data:   Not affected
+Vulnerability Retbleed:          Not affected
+Vulnerability Spec store bypass: Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:        Mitigation; Enhanced IBRS, IBPB conditional, RSB filling, PBRSB-eIBRS SW sequence
+Vulnerability Srbds:             Not affected
+Vulnerability Tsx async abort:   Not affected
+===== Memory =====
+               total        used        free      shared  buff/cache   available
+Mem:           1.0Ti       164Gi       210Gi       1.4Gi       632Gi       832Gi
+Swap:             0B          0B          0B
+===== GPU =====
+===== Python =====
+Python 3.12.3
+===== Conda =====
+
+     active environment : base
+    active env location : /root/miniconda3
+            shell level : 1
+       user config file : /root/.condarc
+ populated config files : /root/.condarc
+          conda version : 24.4.0
+    conda-build version : not installed
+         python version : 3.12.3.final.0
+                 solver : libmamba (default)
+       virtual packages : __archspec=1=sapphirerapids
+                          __conda=24.4.0=0
+                          __glibc=2.35=0
+                          __linux=5.15.0=0
+                          __unix=0=0
+       base environment : /root/miniconda3  (writable)
+      conda av data dir : /root/miniconda3/etc/conda
+  conda av metadata url : None
+           channel URLs : https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/linux-64
+                          https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/noarch
+                          https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/linux-64
+                          https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/noarch
+                          https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch/linux-64
+                          https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch/noarch
+                          https://repo.anaconda.com/pkgs/main/linux-64
+                          https://repo.anaconda.com/pkgs/main/noarch
+                          https://repo.anaconda.com/pkgs/r/linux-64
+                          https://repo.anaconda.com/pkgs/r/noarch
+          package cache : /root/miniconda3/pkgs
+                          /root/.conda/pkgs
+       envs directories : /root/miniconda3/envs
+                          /root/.conda/envs
+               platform : linux-64
+             user-agent : conda/24.4.0 requests/2.31.0 CPython/3.12.3 Linux/5.15.0-78-generic ubuntu/22.04.5 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8 aau/0.4.4 c/. s/. e/.
+                UID:GID : 0:0
+             netrc file : None
+           offline mode : False
+
+
+===== Conda Packages =====
+# packages in environment at /root/miniconda3:
+#
+# Name                    Version                   Build  Channel
+_libgcc_mutex             0.1                        main    defaults
+_openmp_mutex             5.1                       1_gnu    defaults
+absl-py                   2.4.0                    pypi_0    pypi
+anaconda-anon-usage       0.4.4           py312hfc0e8ea_100    defaults
+anyio                     4.14.0                   pypi_0    pypi
+archspec                  0.2.3              pyhd3eb1b0_0    defaults
+argon2-cffi               25.1.0                   pypi_0    pypi
+argon2-cffi-bindings      25.1.0                   pypi_0    pypi
+arrow                     1.4.0                    pypi_0    pypi
+asttokens                 3.0.1                    pypi_0    pypi
+async-lru                 2.3.0                    pypi_0    pypi
+attrs                     26.1.0                   pypi_0    pypi
+babel                     2.18.0                   pypi_0    pypi
+beautifulsoup4            4.15.0                   pypi_0    pypi
+bleach                    6.4.0                    pypi_0    pypi
+blessed                   1.44.0                   pypi_0    pypi
+boltons                   23.0.0          py312h06a4308_0    defaults
+brotli-python             1.0.9           py312h6a678d5_8    defaults
+bzip2                     1.0.8                h5eee18b_6    defaults
+c-ares                    1.19.1               h5eee18b_0    defaults
+ca-certificates           2024.3.11            h06a4308_0    defaults
+certifi                   2024.2.2        py312h06a4308_0    defaults
+cffi                      1.16.0          py312h5eee18b_1    defaults
+charset-normalizer        2.0.4              pyhd3eb1b0_0    defaults
+comm                      0.2.3                    pypi_0    pypi
+conda                     24.4.0          py312h06a4308_0    defaults
+conda-content-trust       0.2.0           py312h06a4308_1    defaults
+conda-libmamba-solver     24.1.0             pyhd3eb1b0_0    defaults
+conda-package-handling    2.2.0           py312h06a4308_1    defaults
+conda-package-streaming   0.9.0           py312h06a4308_0    defaults
+contourpy                 1.3.3                    pypi_0    pypi
+cryptography              42.0.5          py312hdda0065_1    defaults
+cuda-bindings             13.3.1                   pypi_0    pypi
+cuda-pathfinder           1.5.5                    pypi_0    pypi
+cuda-toolkit              13.0.2                   pypi_0    pypi
+cycler                    0.12.1                   pypi_0    pypi
+debugpy                   1.8.21                   pypi_0    pypi
+decorator                 5.3.1                    pypi_0    pypi
+defusedxml                0.7.1                    pypi_0    pypi
+distro                    1.9.0           py312h06a4308_0    defaults
+executing                 2.2.1                    pypi_0    pypi
+expat                     2.6.2                h6a678d5_0    defaults
+fastjsonschema            2.21.2                   pypi_0    pypi
+filelock                  3.29.4                   pypi_0    pypi
+fmt                       9.1.0                hdb19cb5_1    defaults
+fonttools                 4.63.0                   pypi_0    pypi
+fqdn                      1.5.1                    pypi_0    pypi
+fsspec                    2026.6.0                 pypi_0    pypi
+gpustat                   1.1.1                    pypi_0    pypi
+grpcio                    1.81.1                   pypi_0    pypi
+h11                       0.16.0                   pypi_0    pypi
+httpcore                  1.0.9                    pypi_0    pypi
+httpx                     0.28.1                   pypi_0    pypi
+icu                       73.1                 h6a678d5_0    defaults
+idna                      3.7             py312h06a4308_0    defaults
+ipykernel                 7.3.0                    pypi_0    pypi
+ipython                   9.14.1                   pypi_0    pypi
+ipython-pygments-lexers   1.1.1                    pypi_0    pypi
+ipywidgets                8.1.8                    pypi_0    pypi
+isoduration               20.11.0                  pypi_0    pypi
+jedi                      0.20.0                   pypi_0    pypi
+jinja2                    3.1.6                    pypi_0    pypi
+jinxed                    2.0.4                    pypi_0    pypi
+json5                     0.14.0                   pypi_0    pypi
+jsonpatch                 1.33            py312h06a4308_1    defaults
+jsonpointer               2.1                pyhd3eb1b0_0    defaults
+jsonschema                4.26.0                   pypi_0    pypi
+jsonschema-specifications 2025.9.1                 pypi_0    pypi
+jupyter-client            8.9.1                    pypi_0    pypi
+jupyter-core              5.9.1                    pypi_0    pypi
+jupyter-events            0.12.1                   pypi_0    pypi
+jupyter-lsp               2.3.1                    pypi_0    pypi
+jupyter-server            2.20.0                   pypi_0    pypi
+jupyter-server-terminals  0.5.4                    pypi_0    pypi
+jupyterlab                4.5.9                    pypi_0    pypi
+jupyterlab-language-pack-zh-cn 4.5.post3                pypi_0    pypi
+jupyterlab-pygments       0.3.0                    pypi_0    pypi
+jupyterlab-server         2.28.0                   pypi_0    pypi
+jupyterlab-widgets        3.0.16                   pypi_0    pypi
+kiwisolver                1.5.0                    pypi_0    pypi
+krb5                      1.20.1               h143b758_1    defaults
+lark                      1.3.1                    pypi_0    pypi
+ld_impl_linux-64          2.38                 h1181459_1    defaults
+libarchive                3.6.2                h6ac8c49_3    defaults
+libcurl                   8.7.1                h251f7ec_0    defaults
+libedit                   3.1.20230828         h5eee18b_0    defaults
+libev                     4.33                 h7f8727e_1    defaults
+libffi                    3.4.4                h6a678d5_1    defaults
+libgcc-ng                 11.2.0               h1234567_1    defaults
+libgomp                   11.2.0               h1234567_1    defaults
+libmamba                  1.5.8                hfe524e5_2    defaults
+libmambapy                1.5.8           py312h2dafd23_2    defaults
+libnghttp2                1.57.0               h2d74bed_0    defaults
+libsolv                   0.7.24               he621ea3_1    defaults
+libssh2                   1.11.0               h251f7ec_0    defaults
+libstdcxx-ng              11.2.0               h1234567_1    defaults
+libuuid                   1.41.5               h5eee18b_0    defaults
+libxml2                   2.10.4               hfdd30dd_2    defaults
+lz4-c                     1.9.4                h6a678d5_1    defaults
+markdown                  3.10.2                   pypi_0    pypi
+markupsafe                3.0.3                    pypi_0    pypi
+matplotlib                3.11.0                   pypi_0    pypi
+matplotlib-inline         0.2.2                    pypi_0    pypi
+menuinst                  2.0.2           py312h06a4308_1    defaults
+mistune                   3.2.1                    pypi_0    pypi
+mpmath                    1.3.0                    pypi_0    pypi
+nbclient                  0.11.0                   pypi_0    pypi
+nbconvert                 7.17.1                   pypi_0    pypi
+nbformat                  5.10.4                   pypi_0    pypi
+ncurses                   6.4                  h6a678d5_0    defaults
+nest-asyncio2             1.7.2                    pypi_0    pypi
+networkx                  3.6.1                    pypi_0    pypi
+notebook-shim             0.2.4                    pypi_0    pypi
+numpy                     2.4.6                    pypi_0    pypi
+nvidia-cublas             13.1.1.3                 pypi_0    pypi
+nvidia-cuda-cupti         13.0.85                  pypi_0    pypi
+nvidia-cuda-nvrtc         13.0.88                  pypi_0    pypi
+nvidia-cuda-runtime       13.0.96                  pypi_0    pypi
+nvidia-cudnn-cu13         9.20.0.48                pypi_0    pypi
+nvidia-cufft              12.0.0.61                pypi_0    pypi
+nvidia-cufile             1.15.1.6                 pypi_0    pypi
+nvidia-curand             10.4.0.35                pypi_0    pypi
+nvidia-cusolver           12.0.4.66                pypi_0    pypi
+nvidia-cusparse           12.6.3.3                 pypi_0    pypi
+nvidia-cusparselt-cu13    0.8.1                    pypi_0    pypi
+nvidia-ml-py              13.610.43                pypi_0    pypi
+nvidia-nccl-cu13          2.29.7                   pypi_0    pypi
+nvidia-nvjitlink          13.0.88                  pypi_0    pypi
+nvidia-nvshmem-cu13       3.4.5                    pypi_0    pypi
+nvidia-nvtx               13.0.85                  pypi_0    pypi
+openssl                   3.0.13               h7f8727e_1    defaults
+packaging                 23.2            py312h06a4308_0    defaults
+pandocfilters             1.5.1                    pypi_0    pypi
+parso                     0.8.7                    pypi_0    pypi
+pcre2                     10.42                hebb0a14_1    defaults
+pexpect                   4.9.0                    pypi_0    pypi
+pillow                    12.2.0                   pypi_0    pypi
+pip                       24.0            py312h06a4308_0    defaults
+platformdirs              3.10.0          py312h06a4308_0    defaults
+pluggy                    1.0.0           py312h06a4308_1    defaults
+prometheus-client         0.25.0                   pypi_0    pypi
+prompt-toolkit            3.0.52                   pypi_0    pypi
+protobuf                  7.35.1                   pypi_0    pypi
+psutil                    7.2.2                    pypi_0    pypi
+ptyprocess                0.7.0                    pypi_0    pypi
+pure-eval                 0.2.3                    pypi_0    pypi
+pybind11-abi              5                    hd3eb1b0_0    defaults
+pycosat                   0.6.6           py312h5eee18b_1    defaults
+pycparser                 2.21               pyhd3eb1b0_0    defaults
+pygments                  2.20.0                   pypi_0    pypi
+pyparsing                 3.3.2                    pypi_0    pypi
+pysocks                   1.7.1           py312h06a4308_0    defaults
+python                    3.12.3               h996f2a0_1    defaults
+python-dateutil           2.9.0.post0              pypi_0    pypi
+python-json-logger        4.1.0                    pypi_0    pypi
+pyyaml                    6.0.3                    pypi_0    pypi
+pyzmq                     27.1.0                   pypi_0    pypi
+readline                  8.2                  h5eee18b_0    defaults
+referencing               0.37.0                   pypi_0    pypi
+reproc                    14.2.4               h6a678d5_2    defaults
+reproc-cpp                14.2.4               h6a678d5_2    defaults
+requests                  2.31.0          py312h06a4308_1    defaults
+rfc3339-validator         0.1.4                    pypi_0    pypi
+rfc3986-validator         0.1.1                    pypi_0    pypi
+rfc3987-syntax            1.1.0                    pypi_0    pypi
+rpds-py                   2026.5.1                 pypi_0    pypi
+ruamel.yaml               0.17.21         py312h5eee18b_0    defaults
+send2trash                2.1.0                    pypi_0    pypi
+setuptools                69.5.1          py312h06a4308_0    defaults
+six                       1.17.0                   pypi_0    pypi
+soupsieve                 2.8.4                    pypi_0    pypi
+sqlite                    3.45.3               h5eee18b_0    defaults
+stack-data                0.6.3                    pypi_0    pypi
+supervisor                4.3.0                    pypi_0    pypi
+sympy                     1.14.0                   pypi_0    pypi
+tensorboard               2.20.0                   pypi_0    pypi
+tensorboard-data-server   0.7.2                    pypi_0    pypi
+terminado                 0.18.1                   pypi_0    pypi
+tinycss2                  1.5.1                    pypi_0    pypi
+tk                        8.6.14               h39e8969_0    defaults
+torch                     2.12.1+cu130             pypi_0    pypi
+torchvision               0.27.1+cu130             pypi_0    pypi
+tornado                   6.5.7                    pypi_0    pypi
+tqdm                      4.66.2          py312he106c6f_0    defaults
+traitlets                 5.15.1                   pypi_0    pypi
+triton                    3.7.1                    pypi_0    pypi
+truststore                0.8.0           py312h06a4308_0    defaults
+typing-extensions         4.15.0                   pypi_0    pypi
+tzdata                    2026.2                   pypi_0    pypi
+uri-template              1.3.0                    pypi_0    pypi
+urllib3                   2.1.0           py312h06a4308_1    defaults
+wcwidth                   0.8.1                    pypi_0    pypi
+webcolors                 25.10.0                  pypi_0    pypi
+webencodings              0.5.1                    pypi_0    pypi
+websocket-client          1.9.0                    pypi_0    pypi
+werkzeug                  3.1.8                    pypi_0    pypi
+wheel                     0.43.0          py312h06a4308_0    defaults
+widgetsnbextension        4.0.15                   pypi_0    pypi
+xz                        5.4.6                h5eee18b_1    defaults
+yaml-cpp                  0.8.0                h6a678d5_1    defaults
+zlib                      1.2.13               h5eee18b_1    defaults
+zstandard                 0.22.0          py312h2c38b39_0    defaults
+zstd                      1.5.5                hc292b87_2    defaults
